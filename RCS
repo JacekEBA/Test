@@ -1,0 +1,43 @@
+{
+  "representative": { "representativeType": "BOT" },
+  "richCard": {
+    "standaloneCard": {
+      "cardContent": {
+        "title": "🔥 20% OFF Everything",
+        "description": "Use code SAVE20 at checkout. Today only!",
+        "media": {
+          "height": "MEDIUM",
+          "contentInfo": {
+            "fileUrl": "https://example.com/images/promo-20.jpg",
+            "thumbnailUrl": "https://example.com/images/promo-20-thumb.jpg",
+            "altText": "20% Off Promo"
+          }
+        },
+        "suggestions": [
+          {
+            "action": {
+              "openUrlAction": {
+                "url": "https://example.com/shop?coupon=SAVE20"
+              }
+            },
+            "displayText": "Shop Now 🛒"
+          },
+          {
+            "action": {
+              "openUrlAction": {
+                "url": "https://example.com/stores"
+              }
+            },
+            "displayText": "Find a Store 📍"
+          },
+          {
+            "reply": {
+              "text": "Remind me later ⏰",
+              "postbackData": "promo_reminder"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
